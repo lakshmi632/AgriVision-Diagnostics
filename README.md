@@ -137,9 +137,15 @@ Compare model generalization across three evaluation setups using **Macro F1-Sco
 - **Out-of-Scope Crops:** While the HSV color filter rejects non-leaf images, leaves from crops other than Tomato or Potato may still be mapped to the closest known class or flagged as inconclusive.
 - **Advisory Notice:** This tool is intended strictly as an early screening aid—consult a local agricultural extension officer before applying chemical treatments.
 
-  ## Author
+
+## Group Members
 
 **1. Lakshmi Priya P V**
+
+**2. Shreya Sudheer U**
+
+**3. Malavika P Raju**
+
 
 Computer Science and Engineering
 
